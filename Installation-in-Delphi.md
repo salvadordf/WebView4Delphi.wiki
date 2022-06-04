@@ -4,8 +4,8 @@ To build and install WebView4Delphi in Delphi you need to follow these steps :
 * Decompress WebView4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
 * Open the file _packages\WebView4Delphi_group.groupproj_.
-* Select the _Projects→Build all projects_ menu option. If this option fails build WebView4DelphiVCLRTL.bpl, WebView4DelphiFMXRTL.bpl and WebView4Delphi_designtime.bpl individually (in that order).
-* Right click on _WebView4Delphi_designtime.bpl_ in the Projects section and select the Install option.
+* If you want to install the FMX and VCL components then select the _Projects→Build all projects_ menu option. If this option fails build WebView4DelphiVCLRTL.bpl, WebView4DelphiFMXRTL.bpl, WebView4DelphiVCL_designtime.bpl and WebView4DelphiFMX_designtime.bpl individually (in that order). When the build process ends select the _Install_ context menu option in WebView4DelphiVCL_designtime.bpl and WebView4DelphiFMX_designtime.bpl.
+* If you just want to install the VCL components then build WebView4DelphiVCLRTL.bpl and install WebView4DelphiVCL_designtime.bpl.
 
 
 Follow these steps in case you have issues upgrading to a newer version of WebView4Delphi :
