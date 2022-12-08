@@ -1,0 +1,2 @@
+* Is it possible to support the new features found in the "_Prerelease_" packages in WebView4Delphi?
+  * [Microsoft recommends that we should avoid using the prerelease features in production apps.](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/versioning#use-a-prerelease-version-of-the-sdk-along-with-a-preview-channel-of-microsoft-edge) They are considered experimental and they are subject to change. WebView4Delphi will support those features as soon as they are considered stable and they are included in the "_Release_" API.
