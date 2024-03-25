@@ -1,4 +1,4 @@
-To build and install WebView4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 10.1, 10.2, 10.3, 10.4, 11, 11.1 or 11.2 you need to follow these steps :
+To build and install WebView4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 11 or 12 you need to follow these steps :
 * Download the latest version of WebView4Delphi from [GitHub](https://github.com/salvadordf/WebView4Delphi).
 * Decompress WebView4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
@@ -6,7 +6,7 @@ To build and install WebView4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 
 * If you want to install the FMX and VCL components then select the _Projects→Build all projects_ menu option. If this option fails build WebView4DelphiVCLRTL.bpl, WebView4DelphiFMXRTL.bpl, WebView4DelphiVCL_designtime.bpl and WebView4DelphiFMX_designtime.bpl individually (in that order). When the build process ends select the _Install_ context menu option in WebView4DelphiVCL_designtime.bpl and WebView4DelphiFMX_designtime.bpl.
 * If you just want to install the VCL components then build WebView4DelphiVCLRTL.bpl and install WebView4DelphiVCL_designtime.bpl.
 
-To compile and install WebView4Delphi in Delphi 7, 8, 2005, 2006, 2007, 2009, 2010 or XE you need to follow these steps :
+To compile and install WebView4Delphi in Delphi 6, 7, 8, 2005, 2006, 2007, 2009, 2010 or XE you need to follow these steps :
 * Download the latest version of WebView4Delphi from [GitHub](https://github.com/salvadordf/WebView4Delphi).
 * Decompress WebView4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
