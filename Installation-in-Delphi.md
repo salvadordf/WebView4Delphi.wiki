@@ -14,6 +14,8 @@ To compile and install WebView4Delphi in Delphi 6, 7, 8, 2005, 2006, 2007, 2009,
 * Click on the Compile button.
 * Click on the Install button.
 
+**Warning for Delphi 6 users** : It's necessary to install the second Delphi 6 patch before using WebView4Delphi.
+
 Follow these steps in case you have issues upgrading to a newer version of WebView4Delphi :
 * Download the latest WebView4Delphi version from Github.
 * Run Delphi / Rad Studio.
