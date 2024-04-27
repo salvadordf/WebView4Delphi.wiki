@@ -28,5 +28,5 @@ Follow these steps in case you have issues upgrading to a newer version of WebVi
 
 In case you have installed multiple Delphi versions in the same computer and you want to install WebView4Delphi in all Delphi versions you may experience errors. See this [Delphi-PRAXIS forum thread](https://en.delphipraxis.net/topic/11495-delphi-113-cef4delphi/) and this [StackOverflow question](https://stackoverflow.com/questions/8792059/package-bpl-automatic-naming-suffix).
 
-If all installed Delphi version are 10.4.1 or newer the easiest solution is to set the LIB suffix option to $(Auto)
+If all installed Delphi version are 10.4.1 or newer the easiest solution is to set the _LIB suffix_ option to $(Auto)
 ![s8ou6](https://github.com/salvadordf/WebView4Delphi/assets/17946341/13c6c1d9-a8a4-4258-a4d4-9e48907b7ded)
