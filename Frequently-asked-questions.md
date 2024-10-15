@@ -2,3 +2,5 @@
   * [Microsoft recommends that we should avoid using the prerelease features in production apps.](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/versioning#use-a-prerelease-version-of-the-sdk-along-with-a-preview-channel-of-microsoft-edge) They are considered experimental and they are subject to change. WebView4Delphi will support those features as soon as they are considered stable and they are included in the "_Release_" API.
 * Is macOS or Linux supported?
   * Microsoft has decided to discontinue plans for a public release of WebView2 on [macOS](https://github.com/MicrosoftEdge/WebView2Feedback/issues/1314#issuecomment-2211683486) and [Linux](https://github.com/MicrosoftEdge/WebView2Feedback/issues/645#issuecomment-2211683674).
+* Is Microsoft Edge WebView2 Runtime already installed in all devices?
+  * The evergreen version of Microsoft Edge WebView2 Runtime is already included in Windows 11 and in [most of the Windows 10 devices](https://blogs.windows.com/msedgedev/2022/12/14/delivering-microsoft-edge-webview2-runtime-to-managed-windows-10-devices/).
