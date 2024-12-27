@@ -30,3 +30,7 @@ In case you have installed multiple Delphi versions in the same computer and you
 
 If all installed Delphi version are 10.4.1 or newer the easiest solution is to set the _LIB suffix_ option to $(Auto)
 ![s8ou6](https://github.com/salvadordf/WebView4Delphi/assets/17946341/13c6c1d9-a8a4-4258-a4d4-9e48907b7ded)
+
+This YouTube video shows how to install WebView4Delphi in Delphi 12. Enable the subtitles if you don't understand Spanish.
+
+[![WebView4Delphi installation in Delphi 12](https://i.ytimg.com/vi/OwdFgFs6h6k/hqdefault.jpg?sqp=-oaymwE2CPYBEIoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhBIFkocjAP&amp;rs=AOn4CLCt6nh6433uPyk5x_54RbEqD_ccyg)](https://www.youtube.com/watch?v=OwdFgFs6h6k)
