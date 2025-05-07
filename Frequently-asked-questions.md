@@ -13,5 +13,5 @@
 * Where can I download the latest WebView2 Runtime installer?
   * Visit the [official WebView2 Runtime downloads page](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section).
 
-* Where can I download the old versions of the WebView2 Runtime installer?
+* Where can I download old versions of the WebView2 Runtime installer?
   * Search for the URL of the official WebView2 Runtime downloads page in the [Wayback Machine](https://web.archive.org/)
