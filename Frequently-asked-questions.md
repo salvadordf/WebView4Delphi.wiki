@@ -9,3 +9,9 @@
 
 * What was the last WebView4Delphi version that supported Windows 7?
   * The last WebView4Delphi that supported Windows 7 was [1.0.1587.40](https://github.com/salvadordf/WebView4Delphi/releases/tag/1.0.1587.40). You can download the [WebView2 runtime 109.0.1518.78 from here](https://www.catalog.update.microsoft.com/Search.aspx?q=runtime%20edge%20109.0.1518.140). The latest version of the WebView2 runtime doesn't support Windows 7 because [Google announced](https://support.google.com/chrome/thread/185534985/sunsetting-support-for-windows-7-8-1-in-early-2023?hl=en) that Chromium would not support Windows 7, 8.0 or 8.1 in 2022.
+
+* Where can I download the latest WebView2 Runtime installer?
+  * Visit the [official WebView2 Runtime downloads page](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section).
+
+* Where can I download the old versions of the WebView2 Runtime installer?
+  * Search for the URL of the official WebView2 Runtime downloads page in the [Wayback Machine](https://web.archive.org/)
